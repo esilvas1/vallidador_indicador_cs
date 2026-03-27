@@ -1,0 +1,10 @@
+pandas
+openpyxl
+dateutil
+tabulate
+pandasgui
+pathlib
+csv
+oracledb
+sqlalchemy
+python-dotenv

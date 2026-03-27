@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.pdb
+*.egg-info/
+*.egg
+.Python
+.pytest_cache/
+.mypy_cache/
+
+# Virtual env
+.venv/
+venv/
+env/
+ENV/
+
+# Build / dist (PyInstaller, etc.)
+build/
+dist/
+src/build/
+src/dist/
+*.spec
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs / temp
+*.log
+*.tmp
+
+# Secrets
+.env
+
+# Data files
+*.csv
+*.xlsx
+*.pdf
+*.zip
+
